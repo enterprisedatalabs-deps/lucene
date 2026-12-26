@@ -9,15 +9,15 @@ commons-codec = "1.23.0"
 # benchmark/ bzip2 compression
 commons-compress = "1.28.0"
 # See ecj-lint.gradle (used for more linting).
-ecj = "3.46.100"
+ecj = "3.47.0"
 # java linting
-errorprone = "2.53.0"
+errorprone = "2.54.0"
 # markdown documentation generation
 flexmark = "0.64.8"
 # @keep This is GJF version for java source code formatting
 googleJavaFormat = "2.0.0"
 # gradle build support
-groovy = "6.0.1"
+groovy = "6.0.2"
 # test assertions
 hamcrest = "3.0"
 # analysis/icu/, gradle regeneration unicode support
